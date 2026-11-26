@@ -1,0 +1,10 @@
+{
+    "produtos":[
+        {
+            "nome" : "Mouse gamer",
+            "data" : "20/11/26",
+            "valor" : "50R$",
+            "id": 1
+        }
+    ]
+}
